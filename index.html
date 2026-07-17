@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Veterinaria Huellitas</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+
+      /* Fondo con imagen */
+      background: url("inicio.jpg") center/cover no-repeat fixed;
+      position: relative;
+    }
+
+    /* Capa oscura encima del fondo */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.4); /* Ajusta el 0.4 para más o menos transparencia */
+      z-index: 0;
+    }
+
+    div {
+      position: relative;
+      z-index: 1; /* Para que el contenido quede encima de la capa oscura */
+    }
+
+    .menu a {
+      color: white;
+      display: block;
+      margin: 10px 0;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    h1 {
+      background: rgba(0,0,0,0.3); /* Fondo semitransparente para el título */
+      padding: 10px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>Bienvenidos a la veterinaria Huellitas</h1>
+    <div class="menu">
+      <a href="contacto.html">Contacto</a>
+      <a href="servicios.html">Servicio</a>
+      <a href="citas.html">Citas</a>
+      <a href="calendarioll.html">Agenda tu cita</a>
+      
+    </div>
+  </div>
+</body>
+</html>
+
+

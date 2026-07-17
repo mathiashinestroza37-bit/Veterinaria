@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Veterinaria Huellitas - Servicios</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start; /* contenido más arriba */
+      text-align: center;
+      font-family: Arial, sans-serif;
+
+      /* Fondo con imagen agenda */
+      background: url("agenda.jpg") center 80% / cover no-repeat fixed;
+      position: relative;
+      color: white;
+    }
+
+    /* Capa oscura encima del fondo */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.5); /* más oscuro para contraste */
+      z-index: 0;
+    }
+
+    /* Contenedor central */
+    .contenedor {
+      position: relative;
+      z-index: 1; /* encima de la capa oscura */
+      background: rgba(0,0,0,0.6); /* cuadro semitransparente */
+      padding: 30px;
+      border-radius: 12px;
+      max-width: 600px;
+      width: 90%;
+      margin-top: 60px; /* mueve el cuadro hacia abajo */
+    }
+
+    h1, h3 {
+      margin: 10px 0;
+      color: #fff;
+    }
+
+    .servicios {
+      margin-top: 20px;
+      text-align: left;
+    }
+
+    .servicios p {
+      margin: 5px 0;
+      color: #fff;
+    }
+
+    .menu {
+      margin-top: 20px;
+    }
+
+    .menu a {
+      color: #fff;
+      display: inline-block;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+      background: rgba(255,255,255,0.1);
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+
+    .menu a:hover {
+      background: rgba(255,255,255,0.3);
+    }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <h1>Servicios</h1>
+    <h3>Lo que ofrecemos</h3>
+
+    <div class="servicios">
+      <p>Castración</p>
+      <p>Vacunación</p>
+      <p>Consulta general de salud</p>
+      <p>Desparasitación interna y externa</p>
+      <p>Análisis de sangre</p>
+      <p>Ecografía y radiografías</p>
+      <p>Exámenes dermatológicos</p>
+      <p>Corte de pelo y baño</p>
+      <p>Corte de uñas y limpieza de oídos</p>
+      <p>Peluquería canina y felina</p>
+      <p>Odontología</p>
+    </div>
+
+    <div class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="citas.html">Citas</a>
+    </div>
+  </div>
+</body>
+</html>

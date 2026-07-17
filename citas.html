@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Veterinaria Huellitas - Citas</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      color: white;
+      font-family: Arial, sans-serif;
+
+      /* Fondo con la imagen dias.jpg */
+      background: url("dias.jpg") center/cover no-repeat fixed;
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.4);
+      z-index: 0;
+    }
+
+    h1, h2, table, .menu {
+      position: relative;
+      z-index: 1;
+    }
+
+    h1 {
+      background: rgba(0,0,0,0.3);
+      padding: 10px;
+      border-radius: 8px;
+      margin-top: 60px; /* espacio debajo del menú */
+    }
+
+    table {
+      margin-top: 20px;
+      background: rgba(0,0,0,0.5);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    td {
+      padding: 10px;
+      color: #fff;
+    }
+
+    label {
+      font-weight: bold;
+    }
+
+    input {
+      padding: 5px;
+      border-radius: 5px;
+      border: none;
+    }
+
+    .menu {
+      position: fixed;   /* menú fijo arriba */
+      top: 270px;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+      z-index: 2;
+    }
+
+    .menu a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 0 10px;
+      font-size: 18px;
+    }
+
+    .menu a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <!-- Menú arriba -->
+  <div class="menu">
+    <a href="index.html">Inicio</a>
+    <a href="calendarioll.html">Julio</a>
+  </div>
+
+  <h1>Bienvenidos a Veterinaria Huellitas</h1>
+  <h2>Citas</h2>
+  <h2>Registro de mascota</h2>
+
+  <table>
+    <tr>
+      <td><label>Canino o felino:</label></td>
+      <td><input type="text" placeholder=""></td>
+    </tr>
+    <tr>
+      <td><label>Nombre de la mascota:</label></td>
+      <td><input type="text" placeholder=""></td>
+    </tr>
+    <tr>
+      <td><label>Edad:</label></td>
+      <td><input type="text" placeholder=""></td>
+    </tr>
+    <tr>
+      <td><label>Propietario:</label></td>
+      <td><input type="text" placeholder=""></td>
+    </tr>
+    <tr>
+      <td><label>Peso de la mascota:</label></td>
+      <td><input type="text" placeholder=""></td>
+    </tr>
+    <tr>
+      <td><label>Color de la mascota:</label></td>
+      <td><input type="text" placeholder=""></td>
+    </tr>
+    <tr>
+      <td><label>Cuántas vacunas tiene la mascota:</label></td>
+      <td><input type="text" placeholder=""></td>
+    </tr>
+  </table>
+</body>
+</html>
+
+
+

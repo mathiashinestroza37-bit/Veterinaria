@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contacto - Veterinaria Huellitas</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+
+      /* Fondo con imagen de contacto */
+      background: url("petro.jpg.webp") center/cover no-repeat fixed;
+      position: relative;
+    }
+
+    /* Capa oscura encima del fondo */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.4);
+      z-index: 0;
+    }
+
+    div {
+      position: relative;
+      z-index: 1; /* contenido encima de la capa oscura */
+    }
+
+    h1 {
+      background: rgba(0,0,0,0.3);
+      padding: 10px;
+      border-radius: 8px;
+    }
+
+    .info {
+      background: rgba(0,0,0,0.5);
+      padding: 20px;
+      border-radius: 10px;
+      margin-top: 20px;
+      display: inline-block;
+      text-align: left;
+    }
+
+    .info p {
+      margin: 8px 0;
+    }
+
+    .menu {
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    .menu a {
+      color: #fff; /* enlaces en blanco */
+      text-decoration: none;
+      font-weight: bold;
+      margin: 0 10px;
+      font-size: 18px;
+    }
+
+    .menu a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>Contacto - Veterinaria Huellitas</h1>
+    <div class="info">
+      <p><strong>Número:</strong> +57 793 5290567</p>
+      <p><strong>Correo:</strong> veterinariaHuellitas@gmail.com</p>
+    </div>
+
+    <!-- Menú debajo de la info -->
+    <div class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="servicios.html">Servicios</a>
+    </div>
+  </div>
+</body>
+</html>
+
